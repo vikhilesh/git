@@ -1,6 +1,1 @@
 print("Hai")
-print("Hello")
-print("Hey")
-print("Bye")
-print("Sorry")
-print("Again soryy")
